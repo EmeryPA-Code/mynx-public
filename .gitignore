@@ -1,0 +1,8 @@
+# Entorno virtual
+venv/
+# Claves secretas
+.env
+# Archivos específicos de sistema operativo
+.DS_Store
+# Notas privadas:
+notes.txt
