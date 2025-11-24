@@ -1,0 +1,6 @@
+POST http://127.0.0.1:5000/generate
+Content-Type: application/json
+
+{
+    "topic": "ideas para un post de LinkedIn sobre la importancia de usar Git para desarrolladores full stack"
+}
