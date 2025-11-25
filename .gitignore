@@ -6,3 +6,9 @@ venv/
 .DS_Store
 # Notas privadas:
 notes.txt
+
+*.pyc
+
+__pycache__/
+
+cache.db
